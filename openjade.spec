@@ -7,7 +7,7 @@
 Summary:	Parser and tools for SGML + DSSSL
 Name:		openjade
 Version:	1.3.3
-Release:	0.%{prerel}.18
+Release:	0.%{prerel}.19
 License:	BSD
 Group:		Publishing
 Url:		https://openjade.sourceforge.net/
